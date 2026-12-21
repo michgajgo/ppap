@@ -1,15 +1,9 @@
 export const names=['피아노','바이올린','리코더']
-export const solfege='도레미파솔라시'
 export const keys=['a','s','d','f','g','h','j','k','l',';','\'','z','x','c','v']
 export const sharpKeys=['w','e','','t','y','u','','o','p','','b','n','m']
 export const natural=[0,2,4,5,7,9,11]
 export const noteName=(i:number,octave:number)=>'CDEFGAB'[Math.floor(i)%7]+(i%1?'♯':'')+(4+Math.floor(i/7)+octave)
-export const songs=[
-  {name:'작은 별',notes:[0,0,4,4,5,5,4,3,3,2,2,1,1,0]},
-  {name:'환희의 송가',notes:[2,2,3,4,4,3,2,1,0,0,1,2,2,1,1]},
-  {name:'학교종',notes:[4,4,5,5,4,4,2,4,4,2,2,1,4,4,5,5,4,4,2,4,2,1,2,0]},
-]
-export const defaults={volume:70,octaves:[0,0,0],tone:[65,65,65],mirror:true,skeleton:true,threshold:60,facing:'user'}
+export const defaults={volume:70,octaves:[0,0,0],tone:[65,65,65],mirror:true,skeleton:false,threshold:60,facing:'user'}
 export type Settings=typeof defaults
 const recordings:Record<number,string>={48:'C3',57:'A3',60:'C4',64:'E4',67:'G4',69:'A4',72:'C5',76:'E5',79:'G5',81:'A5',84:'C6',88:'E6',91:'G6',93:'A6',96:'C7'}
 

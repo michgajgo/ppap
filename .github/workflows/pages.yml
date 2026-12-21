@@ -1,4 +1,4 @@
-name: Publish AirNote
+name: Publish camera instruments
 on:
   push:
     branches: [main]
