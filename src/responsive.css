@@ -1,0 +1,39 @@
+html{ -webkit-tap-highlight-color:transparent }
+html .stage{padding-top:env(safe-area-inset-top)}
+.stage header,.stage .rail{padding-inline:max(var(--edge),env(safe-area-inset-left)) max(var(--edge),env(safe-area-inset-right))}
+.stage .prop{transition-property:transform;transform-origin:0 0}.stage .sheet select{color:white}
+.stage.full:not(:fullscreen) header{position:absolute;right:0;top:0}.stage.full:not(:fullscreen) header :is(h1,nav){display:none}
+.stage.full:not(:fullscreen) .tools{grid-column:3}
+@media(pointer:fine){html{overscroll-behavior:none}}
+@media(max-width:900px){
+ .stage nav button{min-width:99px;font-size:15px;height:41px;gap:6px}.stage nav svg{width:18px}.stage .tools button{width:41px;height:41px}.stage h1{font-size:23px}.stage .tools{gap:8px}
+ .stage .rail{gap:12px}.stage .intro p{max-width:95vw}.stage .staff{opacity:.68}
+ .stage.stage:not(.inst0) .intro{margin-left:26vw}.stage.stage:not(.inst0) .intro p{max-width:330px}
+ .stage.stage:not(.inst0) .piano-shell{padding-inline:9%}
+}
+@media(max-width:679px){
+ html .stage{--keys:clamp(134px,25dvh,240px);--edge:18px}
+ html .stage header{padding-top:16px;grid-template-columns:1fr auto;row-gap:18px}
+ .stage nav{grid-column:span 2;grid-row:2;width:min(100%,380px);justify-self:center;padding:4px;gap:1px}
+ .stage nav button{min-width:0;flex:1;height:40px;font-size:14px}.stage .tools button{height:39px;width:39px}.stage .tools svg{width:19px}
+ .stage .landscape{background-size:100% 100%,auto 100%}.stage .staff{opacity:.54;top:17%;height:81%;width:115%;left:-7.5%}.stage .staff .notes{display:none}
+ .stage .intro,.stage.stage:not(.inst0) .intro{margin-left:0}.stage .intro h2{font-size:clamp(30px,9.4vw,42px)}.stage .intro p,.stage.stage:not(.inst0) .intro p{font-size:15px;max-width:255px;line-height:1.68;text-wrap:balance;margin-top:12px}
+ .stage .actions{gap:10px;margin-top:23px}.stage .actions button{height:50px;padding:0 21px;font-size:15px;gap:8px}
+ .stage .rail{font-size:13px;gap:12px;padding-bottom:10px}.stage .rail .status{min-height:33px;font-size:12px;padding:0 11px;gap:6px}.stage .rail .status svg{width:15px}.stage .rail .help span{display:none}.stage .rail .help,.stage .volume button{min-width:28px}.stage .rail i{display:none}.stage .volume{gap:6px}.stage .volume input{width:68px}
+ .stage.live .rail .tracking{position:absolute;bottom:49px;left:18px;font-size:12px}.stage.live .volume input{display:none}
+ .stage .piano-shell,.stage.stage:not(.inst0) .piano-shell{padding:8px 6px max(8px,env(safe-area-inset-bottom))}.stage .white{font-size:13px;padding-bottom:20px}.stage .black{height:59%}
+ html .stage:not(.inst0){--keys:20dvh}.stage:not(.live):not(.inst0) .prop{height:min(21dvh,45vw);transform:translate(50vw,calc(131px + 11dvh + env(safe-area-inset-top))) rotate(38deg) translate(-50%,-50%)}.stage:not(.live):not(.inst0) .center{padding-top:20dvh}
+ .stage.stage:not(.inst0) .intro h2{font-size:30px}.stage:not(.inst0) .intro p{display:none}.stage .error{font-size:13px;max-width:90%;top:82%;padding:7px 12px}.stage .sheet{padding:20px}.stage .game{padding:16px;max-width:95vw}.stage .game .sequence{gap:5px}.stage .sequence span{width:10vw;max-width:39px}.stage .loading{font-size:14px;width:84vw;justify-content:center}
+}
+@media(max-width:365px){.stage .actions button{padding:0 15px}.stage nav button{font-size:13px}.stage .rail{gap:5px}}
+@media(max-height:680px) and (max-width:679px){.stage .intro p{font-size:14px;margin-top:6px}.stage .actions{margin-top:15px}.stage:not(.inst0):not(.live) .game{padding:8px;gap:6px}.stage:not(.inst0) .game p{display:none}.stage .prop{opacity:.85}.stage .error{top:80%}}
+@media(max-height:540px){
+ html .stage,html .stage:not(.inst0){--keys:26dvh;--edge:15px}
+ html .stage header{display:flex;align-items:center;justify-content:space-between;padding-top:6px}.stage nav{width:auto;padding:3px}.stage nav button{min-width:87px;font-size:13px;height:32px}.stage .tools button{width:34px;height:34px}.stage h1{font-size:19px}.stage .tools svg{width:17px}
+ .stage .intro h2,.stage.stage:not(.inst0) .intro h2{font-size:clamp(24px,7.3dvh,35px)}.stage .intro p,.stage.stage:not(.inst0) .intro p{display:none}.stage .actions{margin-top:14px}.stage .actions button{height:40px;padding:0 20px;font-size:14px}
+ .stage .rail{padding-bottom:3px;font-size:13px}.stage .rail .status{min-height:29px;padding:0 11px;font-size:12px}.stage .rail button{min-height:32px}.stage .piano-shell,.stage.stage:not(.inst0) .piano-shell{padding-block:5px max(5px,env(safe-area-inset-bottom));padding-inline:max(8px,env(safe-area-inset-left)) max(8px,env(safe-area-inset-right))}.stage .white{font-size:11px;padding-bottom:9px}.stage .black{height:55%}.stage .white b{display:none}
+ .stage .game{padding:6px 14px;gap:5px;font-size:14px}.stage .game p{display:none}.stage .error{font-size:12px;top:80%;padding:4px 10px}.stage .sequence span{width:32px;line-height:32px;height:32px}.stage.live .game progress,.stage.live .game strong,.stage.live .game div:first-child>svg{display:none}.stage.live .game{flex-direction:row-reverse;min-width:0}.stage.live .game>div{width:auto}
+ .stage:not(.live):not(.inst0) .prop{height:44dvh;transform:translate(18vw,37dvh) rotate(27deg) translate(-50%,-50%)}.stage:not(.live):not(.inst0) .center{padding-top:0}.stage.stage:not(.inst0) .intro{margin-left:22vw}
+}
+@media(max-width:560px) and (max-height:540px){.stage h1{display:none}.stage nav button{min-width:67px}.stage nav svg{display:none}.stage .rail .volume input{display:none}.stage.stage:not(.inst0) .intro{margin:0}.stage:not(.live) .prop{display:none}}
+@media(prefers-reduced-motion:reduce){html .stage *{animation:none;transition:none}}
