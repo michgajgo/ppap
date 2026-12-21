@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="820" viewBox="0 0 98 820">
+ <defs>
+  <linearGradient id="wood"><stop stop-color="#261008"/><stop offset=".08" stop-color="#783519"/><stop offset=".22" stop-color="#bd632c"/><stop offset=".31" stop-color="#e19050"/><stop offset=".5" stop-color="#a14b20"/><stop offset=".8" stop-color="#53200c"/><stop offset=".94" stop-color="#38120c"/><stop offset="1" stop-color="#a0542c"/></linearGradient>
+  <linearGradient id="ivory"><stop stop-color="#88754e"/><stop offset=".13" stop-color="#ddc499"/><stop offset=".32" stop-color="#fffcde"/><stop offset=".62" stop-color="#ebd4ad"/><stop offset=".85" stop-color="#a98b64"/><stop offset="1" stop-color="#ffe9bf"/></linearGradient>
+  <linearGradient id="rim" x2="0" y2="1"><stop stop-color="#381908"/><stop offset="1" stop-color="#e6904d"/></linearGradient>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8 .02" numOctaves="3"/><feColorMatrix type="saturate" values="0"/></filter>
+  <g id="hole"><circle r="11" fill="url(#rim)"/><circle cy="-1" r="9" fill="#150c09"/><ellipse cy="2" rx="6" ry="4" fill="#261710"/></g>
+  <g id="ring"><rect width="86" height="14" x="6" rx="5" fill="url(#ivory)" stroke="#7f5534"/><path d="M8 3h82" stroke="white" opacity=".5"/></g>
+  <path id="body" d="M26 5Q49 0 72 5L88 80 85 215Q92 243 80 266L77 647Q95 657 81 688L81 763Q81 781 95 800V811H3V800Q17 781 17 763L17 688Q3 657 21 647L18 266Q6 243 13 215L10 80Z"/>
+  <clipPath id="outline"><use href="#body"/></clipPath>
+ </defs>
+ <use href="#body" fill="url(#wood)"/><rect width="98" height="820" filter="url(#grain)" opacity=".19" clip-path="url(#outline)"/>
+ <path d="M26 5Q49 0 72 5L88 80H10Z" fill="url(#ivory)"/><rect x="7" y="78" width="84" height="7" rx="3" fill="url(#ivory)"/>
+ <path d="M32 99H66L61 143H37Z" fill="url(#rim)"/><path d="M32 99H66L65 113H33Z" fill="#170d09"/>
+ <use href="#ring" y="221"/><use href="#ring" y="245"/><use href="#ring" y="656"/><use href="#ring" y="674"/>
+ <rect width="96" height="18" x="1" y="799" rx="6" fill="url(#ivory)"/><rect width="81" height="7" x="9" y="783" rx="3" fill="url(#ivory)"/>
+ <use href="#hole" x="49" y="328"/><use href="#hole" x="49" y="384"/><use href="#hole" x="49" y="440"/><use href="#hole" x="49" y="511"/><use href="#hole" x="49" y="567"/><use href="#hole" x="45" y="621"/><use href="#hole" x="60" y="736"/>
+</svg>

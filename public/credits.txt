@@ -1,0 +1,14 @@
+Violin: Old violin by Frinck51, cropped, rotated, background removed; this modified photo is CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Old_violin.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Piano and violin recordings: Nicholas Brosowsky, tonejs-instruments, samples CC BY 3.0
+https://github.com/nbrosowsky/tonejs-instruments
+https://creativecommons.org/licenses/by/3.0/
+
+MediaPipe vision runtime and hand, face and pose landmarker models: Google, Apache 2.0
+https://github.com/google-ai-edge/mediapipe
+https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker
+https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker
+https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker
+See mediapipe-license.txt
